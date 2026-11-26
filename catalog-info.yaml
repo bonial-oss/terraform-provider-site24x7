@@ -3,6 +3,7 @@ apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: terraform-provider-site24x7
+  namespace: bonial-oss
   description:
     An open source terrafrom provider for site24x7
   annotations:
@@ -19,4 +20,4 @@ metadata:
 spec:
   type: library
   lifecycle: production
-  owner: ops
+  owner: group:default/ops
